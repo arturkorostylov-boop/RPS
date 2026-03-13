@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+ul {
+    padding-left: none;
+    list-style: none;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    padding: 0;
+    border: none;
+    background-color: transparent;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 5vh;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    overflow: hidden;
+    /* border: 1px solid red; */
+}
+
+
+ul {
+    display: flex;
+    list-style-type: none;
+    column-gap: 5%;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+li button {
+    max-width: 325px;
+    min-height: 355px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 10px solid transparent;
+    transition: all 0.5s ease;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+}
+@media(max-width: 767.99px){
+    li button{
+        max-width: 200px;
+        min-height: 200px;
+    }
+}
+li button:hover {
+    border: 10px solid goldenrod;
+    cursor: pointer;
+    rotate: 5deg;
+}
+
+li button img {
+    max-width: 250px;
+    max-height: 250px;
+}
+
+body.winner .wrapper {
+    display: flex;
+    position: relative;
+    gap: 5%;
+    min-height: 100vh;
+}
+
+.play-again {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 36px;
+    padding: 15px 85px;
+    border: 2px solid black;
+    background: red;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+body.winner.you-win {
+background-image: url(./images/you-win.svg);
+background-repeat: no-repeat;
+}
+
+body.winner.computer-wins {
+background-image: url(./images/computer-wins.svg);
+background-repeat: no-repeat;
+background-position: right top;
+}
+h2.you-win{
+    text-align: right;
+}
+body.winner img {
+    mix-blend-mode: multiply;
+}
+
+.computer-pic img {
+    transform: scaleX(-1);
+}
+@media (max-width: 767.99px){
+
+}
